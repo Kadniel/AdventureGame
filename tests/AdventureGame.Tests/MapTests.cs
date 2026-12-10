@@ -59,7 +59,12 @@ public class MapTests
 
         string map = DungeonMap.Render(player);
 
-        Assert.DoesNotContain("-#-", map);
+        // The legend always explains the symbols, so only the drawing itself is checked.
+        string drawing = string.Join(
+            "\n",
+            map.Split('\n').Where(line => !line.Contains("closed door")));
+
+        Assert.DoesNotContain("-#-", drawing);
         Assert.DoesNotContain("Storage", map);
     }
 

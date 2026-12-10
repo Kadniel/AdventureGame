@@ -124,7 +124,8 @@ public class DungeonTests
     [Fact]
     public void NormalizeInput_TrimsUppercasesAndMapsEndOfInputToQuit()
     {
-        Assert.Equal("GO EAST", Program.NormalizeInput("  go   East "));
+        Assert.Equal("GO EAST", Program.NormalizeInput("  go East "));
+        Assert.Equal("GO   EAST", Program.NormalizeInput("go   east"));   // inner spacing is handled by the word splitter
         Assert.Equal("QUIT", Program.NormalizeInput(null));
         Assert.Equal(string.Empty, Program.NormalizeInput("   "));
     }

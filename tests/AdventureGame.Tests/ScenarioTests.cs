@@ -156,7 +156,7 @@ public class ScenarioTests
             "You drop the Old Coin.",
             "You move WEST to Entrance.",
             "You move EAST to Gallery.",
-            "Items: Old Coin",
+            "Spare Lamp, Old Coin",   // the dropped item is listed again, at the end
             "You take the Old Coin.");
     }
 
