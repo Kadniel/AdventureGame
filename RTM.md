@@ -1,8 +1,8 @@
-﻿# Requirements Traceability Matrix (RTM)
+# Requirements Traceability Matrix (RTM)
 
 GDD revision 1.7.0. Evidence names source files and the xUnit tests that exercise each requirement. `ScenarioTests` drive the real `Program.Main` through scripted console input.
 
-**Verification status:** `dotnet build` and `dotnet test` succeeded with .NET 10.0.405.
+**Verification status:** `dotnet test` reports 138 tests: 138 passed, 0 failed (local run and GitHub Actions run #2, commit 85b4280).
 
 | Requirement ID | Status | Evidence (Component, Artifact, Source File) | Notes |
 |---|---|---|---|
